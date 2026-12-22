@@ -138,7 +138,7 @@ export function Header({ onOpenCS }: HeaderProps) {
           {/* Direct Game Start CTA */}
           <a
             id="btn-header-play"
-            href="https://rg-53.com"
+            href="https://rg-42.com"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-lg bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 text-slate-950 font-bold text-xs sm:text-sm transition-all shadow-md shadow-amber-500/20 whitespace-nowrap shrink-0 active:scale-95"
@@ -174,7 +174,7 @@ export function Header({ onOpenCS }: HeaderProps) {
       {mobileMenuOpen && (
         <div className="md:hidden border-t border-slate-800 bg-slate-950 px-4 pt-3 pb-5 space-y-2">
           <a
-            href="https://rg-53.com"
+            href="https://rg-42.com"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMobileMenuOpen(false)}

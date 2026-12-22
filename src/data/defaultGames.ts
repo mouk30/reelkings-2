@@ -122,7 +122,7 @@ export const INITIAL_9_GAMES: ReelGameItem[] = [
     jackpotAmount: 96800000,
     playerCount: 2580,
     description: '무설치로 편하게 접속하는 대한민국 대표 올인원 릴게임 포털 릴천지! 국내 최대 14종 명작 릴게임(All of The Reel Game) 완벽 모바일 지원, 신규 회원 현금 2만원 즉시 지급 이벤트 및 안전한 초고속 입출금 서비스를 제공합니다.',
-    targetUrl: 'https://rg-53.com/',
+    targetUrl: 'https://rg-42.com',
     features: ['국내 최대 14종 기종 무설치 통합', '신규 가입 현금 2만원 즉시 지급', '3분 안심 초고속 실시간 정산'],
     isSquarePoster: true,
     lastmod: '2026-11-14'
@@ -206,7 +206,7 @@ export const INITIAL_9_GAMES: ReelGameItem[] = [
     jackpotAmount: 89320000,
     playerCount: 1320,
     description: '거친 폭풍우와 번개 사이를 가르고 솟구치는 거대한 죠스급 백상어의 무자비한 이빨! 하이롤러 매니아들이 열광하는 최고 배당 잭팟 족보를 탑재했습니다.',
-    targetUrl: 'https://rg-53.com',
+    targetUrl: 'https://rg-42.com',
     features: ['번개 스톰 특수 예시 사운드', '죠스 와일드 바이트 콤보', '하이롤러 최고 배당 테이블'],
     isSquarePoster: true,
     lastmod: '2026-11-14'
@@ -227,7 +227,7 @@ export const INITIAL_9_GAMES: ReelGameItem[] = [
     jackpotAmount: 58900000,
     playerCount: 1670,
     description: '황금빛 초싸이언 손오공의 폭발적인 에너지와 천상 선녀의 신비로운 사랑이 결합된 명작 판타지 릴게임! 하트 트리거 시 황금빛 777이 연쇄 폭발하며 압도적인 고배당을 형성합니다.',
-    targetUrl: 'https://rg-53.com',
+    targetUrl: 'https://rg-42.com',
     features: ['초싸이언 손오공 파워업', '천상선녀 하트 보너스', '황금빛 777 연속 폭발'],
     isSquarePoster: true,
     lastmod: '2026-11-14'
@@ -248,7 +248,7 @@ export const INITIAL_9_GAMES: ReelGameItem[] = [
     jackpotAmount: 97450000,
     playerCount: 1780,
     description: '황금 제독의 지휘 아래 거대한 황금 전함 야마토가 폭풍우를 가르고 진격합니다! 주포 일제 사격 애니메이션과 황금검 발도 연출로 초대형 잭팟을 격침하세요.',
-    targetUrl: 'https://rg-53.com',
+    targetUrl: 'https://rg-42.com',
     features: ['황금 주포 일제 사격 예시', '황금검 세이버 잭팟', '대규모 연타 함대 배틀'],
     isSquarePoster: true,
     lastmod: '2026-11-14'
